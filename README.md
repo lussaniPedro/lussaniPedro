@@ -2,9 +2,9 @@
 
 # Pedro Lussani
 
-### Backend Developer | Software Development
+### Full Stack Developer | Software Development Student
 
-Desenvolvedor apaixonado por tecnologia e criação de soluções. Atualmente focado em desenvolvimento backend, arquitetura de software e construção de aplicações modernas. Sempre buscando aprender e evoluir através de novos desafios.
+Atualmente focado no estudo e desenvolvimento de aplicações web, desktop e mobile, arquitetura de software e integração de LLMs e redes neurais. Também exploro o desenvolvimento de sistemas de baixo nível utilizando C e C++.
 
 ![Profile Views](https://komarev.com/ghpvc/?username=lussaniPedro&color=8B5CF6&style=flat-square)
 
