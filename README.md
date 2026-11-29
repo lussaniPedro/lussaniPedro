@@ -1,62 +1,107 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:090014,100:4B0082&height=110&section=header&text=PEDRO%20LUSSANI&fontSize=32&fontColor=00E5FF&animation=fadeIn" width="100%"/>
+# Pedro Lussani
 
-**Backend Developer | Full Stack Developer**
+### `Backend Developer | Software Engineering Student`
 
-Java • Spring Boot • TypeScript • React Native • MongoDB
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Building+solutions+with+code;Java+%7C+Spring+Boot+%7C+React;Always+learning%2C+always+building." />
 
-[![GitHub](https://img.shields.io/badge/GitHub-090014?style=flat-square&logo=github&logoColor=00E5FF)](https://github.com/SEU_USUARIO)
-[![Profile Views](https://komarev.com/ghpvc/?username=SEU_USUARIO&style=flat-square&color=6A00FF)](https://github.com/SEU_USUARIO)
-
-</div>
-
-### ⚡ Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,spring,ts,js,react,nextjs,mongodb,postgres,docker,linux,git,github&theme=dark" />
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lussaniPedro)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](SEU_LINKEDIN)
 
 </div>
 
-### 📊 GitHub Stats
+---
+
+### `01. // ABOUT ME`
+
+```java
+public class PedroLussani {
+    String role = "Backend Developer";
+    String focus = "Software Development";
+    String[] interests = {
+        "Backend Architecture",
+        "APIs & Distributed Systems",
+        "Database Management",
+        "Cybersecurity"
+    };
+
+    boolean alwaysLearning = true;
+}
+```
+
+---
+
+### `02. // TECH STACK`
+
+**Backend Development**
+
+<img src="https://skillicons.dev/icons?i=java,spring,php,python,c" />
+
+**Frontend & Mobile Development**
+
+<img src="https://skillicons.dev/icons?i=react,tailwind,flutter,dart" />
+
+**Databases**
+
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql" />
+
+**Tools & Environment**
+
+<img src="https://skillicons.dev/icons?i=git,github,linux,docker,idea,vscode,postman" />
+
+---
+
+### `03. // GITHUB ANALYTICS`
 
 <div align="center">
 
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&bg_color=090014&title_color=00E5FF&icon_color=9D4EDD&include_all_commits=true"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=lussaniPedro&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
 
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight&hide_border=true&bg_color=090014&title_color=00E5FF"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lussaniPedro&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 
-<img width="95%" src="https://streak-stats.demolab.com?user=SEU_USUARIO&theme=tokyonight&hide_border=true&background=090014&ring=9D4EDD&fire=00E5FF"/>
+<img width="80%" src="https://streak-stats.demolab.com?user=lussaniPedro&theme=tokyonight&hide_border=true" />
 
 </div>
 
-### 🏆 Trophies
+---
+
+### `04. // CONTRIBUTION ACTIVITY`
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=SEU_USUARIO&theme=discord&no-frame=true&no-bg=true&column=6&margin-w=5"/>
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=lussaniPedro&theme=tokyo-night&hide_border=true&area=true" />
 
 </div>
 
-### 📈 Activity
+---
+
+### `05. // GITHUB TROPHIES`
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SEU_USUARIO&bg_color=090014&color=00E5FF&line=9D4EDD&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+<img width="95%" src="https://github-profile-trophy.vercel.app/?username=lussaniPedro&theme=tokyonight&no-frame=true&no-bg=true&column=7" />
 
 </div>
 
-### 🐍 Contributions
+---
+
+### `06. // CONTRIBUTION SNAKE`
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+<img width="95%" src="https://raw.githubusercontent.com/lussaniPedro/lussaniPedro/output/github-contribution-grid-snake.svg" />
 
 </div>
 
+---
+
 <div align="center">
 
-<sub>Building. Learning. Improving. | 2026</sub>
+### `07. // END OF FILE`
+
+<img src="https://komarev.com/ghpvc/?username=lussaniPedro&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS" />
+
+*Building. Learning. Improving.*
 
 </div>
