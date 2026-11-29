@@ -4,7 +4,7 @@
 
 ### Full Stack Developer | Software Development Student
 
-Atualmente focado no estudo e desenvolvimento de aplicações web, desktop e mobile, arquitetura de software e integração de LLMs e redes neurais. Também exploro o desenvolvimento de sistemas de baixo nível utilizando C e C++.
+Atualmente focado no estudo e desenvolvimento de aplicações web, desktop e mobile, construção de APIs RESTful, arquitetura de software e integração de LLMs e redes neurais. Também exploro o desenvolvimento de sistemas de baixo nível utilizando C e C++.
 
 ![Profile Views](https://komarev.com/ghpvc/?username=lussaniPedro&color=8B5CF6&style=flat-square)
 
@@ -16,7 +16,7 @@ Atualmente focado no estudo e desenvolvimento de aplicações web, desktop e mob
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,dart,flutter,react,python,php,c,mongodb,postgres,mysql,tailwind,git,github,linux,docker&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,spring,dart,flutter,js,ts,react,python,php,laravel,c,cpp,mongodb,postgres,mysql,tailwind,git,github,linux,docker&theme=dark" />
 
 </div>
 
