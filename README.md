@@ -1,8 +1,10 @@
- <div align="center">
+<div align="center">
 
-# Pedro Lussani
+<div align="center">
+  <img src="./assets/profile-banner.svg" width="100%" alt="Pedro Lussani - Software Developer" />
+</div>
 
-### Full Stack Developer | Software Development Student
+---
 
 Atualmente focado no estudo e desenvolvimento de aplicações web, desktop e mobile, construção de APIs RESTful, arquitetura de software e integração de LLMs e redes neurais. Também exploro o desenvolvimento de sistemas de baixo nível utilizando C e C++.
 
@@ -25,15 +27,5 @@ Atualmente focado no estudo e desenvolvimento de aplicações web, desktop e mob
 ### 📊 GitHub Statistics
 
 <div align="center">
-
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lussaniPedro&theme=tokyonight" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lussaniPedro&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" />
-
-</div>
-
-<div align="center">
-
-<img width="70%" src="https://streak-stats.demolab.com?user=lussaniPedro&theme=transparent&hide_border=true&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA&sideLabels=A78BFA&dates=888888" />
-
+  <img src="./profile-3d-contrib/profile-purple.svg" width="95%" />
 </div>
