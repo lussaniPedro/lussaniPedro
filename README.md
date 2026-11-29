@@ -26,7 +26,7 @@ Atualmente focado no estudo e desenvolvimento de aplicações web, desktop e mob
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=lussaniPedro&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C9D1D9&hide_title=true" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lussaniPedro&theme=tokyonight" />
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lussaniPedro&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" />
 
