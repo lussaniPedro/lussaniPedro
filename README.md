@@ -18,7 +18,7 @@ Atualmente focado no estudo e desenvolvimento de aplicações web, desktop e mob
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,dart,flutter,js,ts,react,python,php,laravel,c,cpp,mongodb,postgres,mysql,tailwind,git,github,linux,docker&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,spring,dart,flutter,js,ts,react,python,fastapi,php,laravel,c,cpp,mongodb,postgres,mysql,tailwind,git,github,linux,docker&theme=dark" />
 
 </div>
 
