@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#10091D"/>
+      <stop offset=".5" stop-color="#211038"/>
+      <stop offset="1" stop-color="#090611"/>
+    </linearGradient>
+
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(420 0 0 250 850 120)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9333EA" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#9333EA" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="name" x1="260" y1="110" x2="920" y2="190" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset=".55" stop-color="#E9D5FF"/>
+      <stop offset="1" stop-color="#C084FC"/>
+    </linearGradient>
+
+    <linearGradient id="line" x1="250" y1="0" x2="950" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6B21A8" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#C084FC"/>
+      <stop offset="1" stop-color="#6B21A8" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#C084FC" stroke-opacity=".07"/>
+    </pattern>
+
+    <filter id="blur" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="35"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="300" rx="18" fill="url(#background)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#glow)"/>
+
+  <ellipse cx="920" cy="145" rx="180" ry="90" fill="#9333EA" opacity=".18" filter="url(#blur)"/>
+
+  <g stroke="#A855F7" stroke-opacity=".2">
+    <path d="M950 0L1200 250"/>
+    <path d="M1030 0L1200 170"/>
+    <path d="M870 0L1200 330"/>
+    <path d="M1200 70L970 300"/>
+    <path d="M1120 0L820 300"/>
+  </g>
+
+  <g fill="#C084FC">
+    <circle cx="1030" cy="65" r="2" opacity=".8"/>
+    <circle cx="1090" cy="115" r="1.5" opacity=".6"/>
+    <circle cx="970" cy="230" r="2" opacity=".5"/>
+    <circle cx="1140" cy="210" r="1.5" opacity=".7"/>
+  </g>
+
+  <text x="600" y="82" text-anchor="middle"
+        fill="#C084FC" font-family="Arial, sans-serif"
+        font-size="13" font-weight="600" letter-spacing="5">
+    FULL STACK DEVELOPER
+  </text>
+
+  <text x="600" y="169" text-anchor="middle"
+        fill="url(#name)" font-family="Arial, Helvetica, sans-serif"
+        font-size="66" font-weight="800" letter-spacing="1">
+    PEDRO LUSSANI
+  </text>
+
+  <rect x="390" y="194" width="420" height="1.5" rx="1" fill="url(#line)"/>
+
+  <text x="600" y="230" text-anchor="middle"
+        fill="#BDA9D5" font-family="Arial, sans-serif"
+        font-size="13" font-weight="500" letter-spacing="3">
+    SOFTWARE DEVELOPMENT STUDENT
+  </text>
+
+  <text x="34" y="270" fill="#806B9F"
+        font-family="monospace" font-size="10" letter-spacing="2">
+    &lt;/&gt;
+  </text>
+
+  <text x="1166" y="270" text-anchor="end"
+        fill="#806B9F" font-family="monospace"
+        font-size="10" letter-spacing="2">
+    EST. 2026
+  </text>
+
+  <rect x=".5" y=".5" width="1199" height="299" rx="17.5" stroke="#A855F7" stroke-opacity=".25"/>
+</svg>
